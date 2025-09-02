@@ -22,7 +22,7 @@ def play_game():
             elif guess > number_to_guess:
                 print("Too High! Try again.\n")
             else:
-                print("Correct! You guessed the number\n")
+                print("Correct! You guessed the number  and you won by",attempts,"attempts\n")
                 break
         except ValueError:
             print("Invalid input. Please enter a number.\n")
@@ -37,3 +37,4 @@ def main():
 main()
 display_instructions()
 play_game()
+
